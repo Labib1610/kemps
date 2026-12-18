@@ -1,0 +1,12 @@
+{
+  "name": "Kemps!",
+  "short_name": "Kemps",
+  "description": "The secret-signal card game for teams of two — play on your phones at the same table.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2a20",
+  "theme_color": "#0f3d2e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "kemps",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kemps card game — static site, no build step. package.json only exists to run the engine tests.",
+  "type": "module",
+  "scripts": { "test": "node test/engine.test.js" },
+  "license": "MIT"
+}
